@@ -62,5 +62,6 @@ public class Chapter7_10 {
 
         // Display result
         System.out.println("Row with most 1s: " + maxRow);
+        sc.close();
     }
 }

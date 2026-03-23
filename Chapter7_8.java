@@ -52,5 +52,6 @@ public class Chapter7_8 {
 
         // Display result
         System.out.println("Maximum value: " + result);
+        sc.close();
     }
 }

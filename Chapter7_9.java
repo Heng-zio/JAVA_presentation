@@ -46,5 +46,6 @@ public class Chapter7_9 {
 
         // Display result
         System.out.println("Distinct values: " + list);
+        sc.close();
     }
 }
